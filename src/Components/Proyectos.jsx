@@ -43,9 +43,7 @@ export const Proyectos = () => {
             
           </div>
 
-          <div class="contenedor-trapecio">
-            <div class="trapecio-wii"> {formattedTime} </div>
-          </div>
+          c
 
     </div>
   )

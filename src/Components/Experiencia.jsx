@@ -42,6 +42,7 @@ export const Experiencia = () => {
           </div>
         ))}
       </div>
+      
     </div>
   )
 }

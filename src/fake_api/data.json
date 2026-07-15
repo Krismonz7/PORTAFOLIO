@@ -2,21 +2,15 @@
     "data": [
     {
       "imagen": "https://i.ibb.co/hJvwYPMP/proyecto-1.webp",
-      "titulo_proyecto": "Nintendo Wii",
+      "titulo_proyecto": "Proyecto Gif App - consumo de apis basico para solicitudes",
 
-      "descripcion_proyecto": "Consola de videojuegos desarrollada por Nintendo y lanzada en 2006. Se destacó por su innovador control por movimiento y su enfoque en el entretenimiento familiar."
+      "descripcion_proyecto": "Web basca con la cual aprendi el consumo de apis."
     },
     {
       "imagen": "https://i.ibb.co/hJvwYPMP/proyecto-1.webp",
-      "titulo_proyecto": "Nintendo Wii",
+      "titulo_proyecto": "AGRM - Reserva de mesas",
 
-      "descripcion_proyecto": "Consola de videojuegos desarrollada por Nintendo y lanzada en 2006. Se destacó por su innovador control por movimiento y su enfoque en el entretenimiento familiar."
-    },
-    {
-
-      "imagen": "https://i.ibb.co/hJvwYPMP/proyecto-1.webp",
-      "titulo_proyecto": "Nintendo Wii",
-      "descripcion_proyecto": "Consola de videojuegos desarrollada por Nintendo y lanzada en 2006. Se destacó por su innovador control por movimiento y su enfoque en el entretenimiento familiar."
+      "descripcion_proyecto": "Web mas elaborada con crecion de api propia para la gestion de reservas y cancelacion de las mismas, ayudo a reducir el problea de las reservas fantasma."
     }
 ]
 }
