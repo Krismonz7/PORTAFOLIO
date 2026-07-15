@@ -307,36 +307,36 @@ Home{
 }
 .body .tarjetas .tarjeta .imagen_tarjeta{
 
-    width: 10%;
-
+    width: 14%;
     height: 90%;
+
     border-bottom: 5px solid #00f2ff;
 }
+
 
 .body .tarjetas .tarjeta h3{
     width: 90%;
     height: 21%;
     border-bottom: 5px solid cyan;
-    
-
     margin: auto;
     padding: auto;
     display: flex;
     flex-direction: row;
     align-items: center;
-    text-align: center;
 
+    text-align: center;
     justify-content: center;
 }
 
 .body .tarjetas .tarjeta .info p{
     width: 90%;
+
     height: 35%;
     border-radius: 15px;
+
     margin: auto;
     padding: auto;
     display: flex;
-
     flex-direction: row;
     align-items: center;
     text-align: center;

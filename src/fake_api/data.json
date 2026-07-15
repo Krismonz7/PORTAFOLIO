@@ -1,16 +1,18 @@
 {
     "data": [
     {
-      "imagen": "https://i.ibb.co/hJvwYPMP/proyecto-1.webp",
+      "imagen": "https://i.ibb.co/tPWksySq/gif-expert-app.png",
       "titulo_proyecto": "Proyecto Gif App - consumo de apis basico para solicitudes",
 
-      "descripcion_proyecto": "Web basca con la cual aprendi el consumo de apis."
+      "descripcion_proyecto": "Web basca con la cual aprendi el consumo de apis.",
+      "link":"https://gif-expert-app-kriz.netlify.app/"
     },
     {
-      "imagen": "https://i.ibb.co/hJvwYPMP/proyecto-1.webp",
+      "imagen": "https://i.ibb.co/xKGNNJKC/agrm.png",
       "titulo_proyecto": "AGRM - Reserva de mesas",
 
-      "descripcion_proyecto": "Web mas elaborada con crecion de api propia para la gestion de reservas y cancelacion de las mismas, ayudo a reducir el problea de las reservas fantasma."
+      "descripcion_proyecto": "Web mas elaborada con crecion de api propia para la gestion de reservas y cancelacion de las mismas, ayudo a reducir el problea de las reservas fantasma. Cuenta con rol de administrador, ceracion de mesas, generacion de reportes y se piesna implementar automatizacion de envio de correos",
+      "link":"https://agrm-table-reseravtion-project.netlify.app/"
     }
 ]
 }
