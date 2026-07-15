@@ -1,0 +1,150 @@
+/* Contenedor principal alineado al body de la Home */
+.estudios-container {
+    width: 100%;
+    padding: 6vh 5vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Título consistente con Skills.css */
+.estudios-titulo {
+    font-size: 2.2rem;
+    color: #ffffff;
+    margin-bottom: 5vh;
+    text-shadow: 0 0 10px rgba(124, 203, 255, 0.6);
+    border-bottom: 3px solid #7CCBFF;
+    padding-bottom: 10px;
+    border-radius: 2px;
+}
+
+/* Contenedor vertical de tarjetas anchas */
+.tarjetas-estudios {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 25px;
+}
+
+/* Tarjeta larga (hereda el 90% de ancho de Proyectos.css y estilos de Skills.css) */
+.tarjeta-estudio {
+    width: 90%;
+    min-height: 20vh;
+    border: 1px solid #eee;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 25px;
+    padding: 25px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    
+    /* Degradado idéntico a tus tarjetas y skills */
+    background: linear-gradient(
+      180deg,
+      #F8FCFF 0%,
+      #D9F1FF 55%,
+      #7CCBFF 100%
+    );
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Brillo y elevación en Hover */
+.tarjeta-estudio:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 24px rgba(124, 203, 255, 0.4);
+}
+
+/* Círculo para el icono o emoji (Heredado de Skills) */
+.estudio-icono-wrapper {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.1), 0 4px 10px rgba(0,0,0,0.15);
+    border: 2px solid #7CCBFF;
+    flex-shrink: 0; /* Evita que el círculo se aplaste en pantallas pequeñas */
+    margin-right: 25px;
+}
+
+.estudio-icono {
+    font-size: 2.2rem;
+}
+
+/* Caja de información principal */
+.info-estudio {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: left; /* Alineación a la izquierda típica de tarjetas anchas */
+    color: #1a1a1a;
+}
+
+/* Fila superior con título y año a los extremos */
+.estudio-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #2ad8ff;
+    padding-bottom: 6px;
+    margin-bottom: 8px;
+}
+
+.info-estudio h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.estudio-periodo {
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #0077b6;
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 4px 12px;
+    border-radius: 12px;
+    border: 1px solid #7CCBFF;
+}
+
+/* Nombre de la institución */
+.info-estudio h4 {
+    font-size: 1.1rem;
+    color: #333333;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+/* Descripción del estudio */
+.info-estudio p {
+    font-size: 0.95rem;
+    color: #444444;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* Adaptación para pantallas móviles */
+@media (max-width: 768px) {
+    .tarjeta-estudio {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    
+    .estudio-icono-wrapper {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    
+    .estudio-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .info-estudio {
+        text-align: center;
+    }
+}

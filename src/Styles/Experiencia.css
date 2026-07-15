@@ -1,0 +1,113 @@
+/* Contenedor principal alineado a tu body */
+.experiencia-container {
+    width: 100%;
+    padding: 6vh 5vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Título de sección */
+.experiencia-titulo {
+    font-size: 2.2rem;
+    color: #ffffff;
+    margin-bottom: 5vh;
+    text-shadow: 0 0 10px rgba(124, 203, 255, 0.6);
+    border-bottom: 3px solid #7CCBFF;
+    padding-bottom: 10px;
+    border-radius: 2px;
+}
+
+/* Contenedor de la cuadrícula de tarjetas */
+.tarjetas-experiencia {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Tarjeta individual con +5vh de altura (23vh de alto) */
+.tarjeta-experiencia {
+    width: 260px;
+    height: 31vh; /* 👈 Altura incrementada */
+    border: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly; /* Distribución vertical perfecta */
+    border-radius: 25px;
+    padding: 20px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    
+    /* Degradado estético de la Wii */
+    background: linear-gradient(
+      180deg,
+      #F8FCFF 0%,
+      #D9F1FF 55%,
+      #7CCBFF 100%
+    );
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Brillo y elevación interactiva */
+.tarjeta-experiencia:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 12px 24px rgba(124, 203, 255, 0.5);
+}
+
+/* Círculo interior para el emoji o logo */
+.experiencia-icono-wrapper {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.1), 0 4px 10px rgba(0,0,0,0.15);
+    border: 2px solid #7CCBFF;
+}
+
+.experiencia-icono {
+    font-size: 2.2rem;
+}
+
+/* Bloque de textos internos */
+.info-experiencia {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #1a1a1a;
+}
+
+.info-experiencia h3 {
+    font-size: 1.2rem;
+    margin: 0;
+    font-weight: 700;
+    border-bottom: 2px solid #2ad8ff;
+    width: 85%;
+    padding-bottom: 4px;
+    text-align: center;
+}
+
+.info-experiencia h4 {
+    font-size: 1rem;
+    color: #333333;
+    margin-top: 6px;
+    margin-bottom: 2px;
+    font-weight: 600;
+}
+
+.info-experiencia p {
+    font-size: 0.85rem;
+    color: #666666;
+    font-weight: bold;
+    margin: 0;
+}

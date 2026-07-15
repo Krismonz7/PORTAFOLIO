@@ -1,0 +1,22 @@
+{
+    "data": [
+    {
+      "imagen": "https://i.ibb.co/hJvwYPMP/proyecto-1.webp",
+      "titulo_proyecto": "Nintendo Wii",
+
+      "descripcion_proyecto": "Consola de videojuegos desarrollada por Nintendo y lanzada en 2006. Se destacó por su innovador control por movimiento y su enfoque en el entretenimiento familiar."
+    },
+    {
+      "imagen": "https://i.ibb.co/hJvwYPMP/proyecto-1.webp",
+      "titulo_proyecto": "Nintendo Wii",
+
+      "descripcion_proyecto": "Consola de videojuegos desarrollada por Nintendo y lanzada en 2006. Se destacó por su innovador control por movimiento y su enfoque en el entretenimiento familiar."
+    },
+    {
+
+      "imagen": "https://i.ibb.co/hJvwYPMP/proyecto-1.webp",
+      "titulo_proyecto": "Nintendo Wii",
+      "descripcion_proyecto": "Consola de videojuegos desarrollada por Nintendo y lanzada en 2006. Se destacó por su innovador control por movimiento y su enfoque en el entretenimiento familiar."
+    }
+]
+}

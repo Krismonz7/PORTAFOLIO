@@ -1,0 +1,407 @@
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: 'Varela Round', sans-serif;
+}
+
+Home{
+    width: 90vw;
+
+    height: 100vh;
+}
+.header{
+
+    width: 100%;
+    height: 28vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start; /* 👈 clave */
+    gap: 20px; /* separación natural */
+    font-family: 'Varela Round', sans-serif;
+    background: linear-gradient(
+    180deg,
+    #FFFFFF 0%,
+    #E6F7FF 50%,
+    #A7D8FF 100%
+    );
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    
+    color: white;
+    padding: 0 20px; /* evita que todo quede pegado */
+}
+.header .image{
+    width: 10vw;
+
+    height: 21vh;
+    border-radius: 50%;
+    border: 1px solid #6dc2ff;
+    position: relative;
+    overflow: hidden;
+    margin-left: 50px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: all 0.5s ease;/*Para la animacion */
+    position: relative;
+
+    overflow: hidden;/*aniamcion de transicion*/
+    border-radius: 50%;
+}
+.header .image:hover{
+    transform: scale(1.1);
+}
+
+
+.header .image img{
+    position: absolute;
+    top: 0;
+
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+
+    transition: opacity 0.5s ease;
+}
+
+.img1{
+    opacity: 1;
+}
+
+.img2{
+    opacity: 0;
+
+}
+.image:hover .img1{
+    opacity: 0;
+}
+
+.image:hover .img2{
+    opacity: 1;
+}
+
+
+.header .menu{
+    border: 1px solid #eee;
+    width: 80%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 0;
+    
+
+    margin-right: 0;
+    background: linear-gradient(
+    180deg,
+    #F8FCFF 0%,
+    #D9F1FF 55%,
+    #7CCBFF 100%
+    );
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+    border-top-left-radius: 42px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+
+}
+.header .menu .boton{
+    width: 19%;
+    height: 90%;
+    display: flex;
+    text-align: center;
+    color: #333333;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #eee;
+    margin: 0 auto;
+    border-top-left-radius: 42px;
+
+    /*Para la animacion */
+    transition: all 0.5s ease;
+
+    background: linear-gradient(
+    180deg,
+    #F8FCFF 0%,
+
+    #D9F1FF 55%,
+    #7CCBFF 100%
+    );
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+}
+.header .menu .boton:hover{  
+    transform: scale(1.1);
+
+}
+
+.body{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+
+    background: radial-gradient(
+    ellipse at center, 
+    #2c2c2e 0%,    /* Gris oscuro iluminado en el centro */
+    #1c2d33 40%,   /* Transición a un tono más profundo */
+    #0a0a0a 80%,   /* Casi negro */
+    #000000 100%   /* Negro absoluto en los bordes y esquinas */
+    );
+    /* Un sutil granulado o textura ayuda a que se vea más realista */
+    background-blend-mode: overlay;
+
+    color:white;
+    justify-content: center;
+    padding: 0%;
+    
+    margin: 0;
+}
+
+/*Prueba*/
+.contenedor-trapecio {
+  /* Necesitamos un contenedor padre para darle perspectiva 3D */
+
+
+    perspective: 400px; 
+    width: 450px;
+    margin: 50px auto;
+    margin-top: auto;
+    margin-bottom: 0px;    
+}
+
+.trapecio-wii {
+  width: 100%;
+  height: 120px;
+  /* El color celeste y el borde negro grueso de tu dibujo */
+  background: linear-gradient(
+
+    180deg,
+    #F8FCFF 0%,
+    #D9F1FF 55%,
+
+    #7CCBFF 100%
+    );
+  /* Redondeamos solo las esquinas inferiores */
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  /* ORIGIN TOP: Hace que el eje de rotación sea la línea de arriba (así la parte superior no cambia de tamaño).
+    ROTATEX: Empuja la base hacia el fondo de la pantalla, encogiéndola y creando la inclinación de ~20°.
+  */
+  transform-origin: top;
+
+  transform: rotateX(25deg);
+    border: 1px solid #ffffff;
+    background: linear-gradient(
+    180deg,
+    #F8FCFF 0%,
+    #D9F1FF 55%,
+    #a3d8fb 100%
+    );
+    font-size: 28px;
+
+    color: #000;
+    margin-top: 0px;
+    margin-bottom: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    text-align: center;
+
+    align-items: center;
+    
+}
+.body .tarjetas{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+    width: 100%;
+    height: auto;
+    padding-bottom: 10vh;
+    padding-top: 10vh;
+    border: 1px solid #eee;
+}
+.body .tarjetas .tarjeta{
+    width: 90%;
+
+    height: 35vh;
+    border: 1px solid #eee;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+    align-items: center;
+    border-radius: 25px;
+
+    padding: 21px;
+    margin: 2.5vh auto;
+    
+    
+    background: linear-gradient(
+      180deg,
+      #F8FCFF 0%,
+      #D9F1FF 55%,
+      #7CCBFF 100%
+    );
+}
+.body .tarjetas .tarjeta .imagen_tarjeta{
+
+    width: 10%;
+
+    height: 90%;
+    border-bottom: 5px solid #00f2ff;
+}
+
+.body .tarjetas .tarjeta h3{
+    width: 90%;
+    height: 21%;
+    border-bottom: 5px solid cyan;
+    
+
+    margin: auto;
+    padding: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+
+    justify-content: center;
+}
+
+.body .tarjetas .tarjeta .info p{
+    width: 90%;
+    height: 35%;
+    border-radius: 15px;
+    margin: auto;
+    padding: auto;
+    display: flex;
+
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.body .tarjetas .tarjeta .info{
+    width: 80%;
+    height: 85%;
+
+    
+    
+    
+    margin: auto;
+    padding: auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    
+    color: rgb(0, 0, 0);
+    border-bottom: 5px solid cyan;
+}
+
+.footer{
+    width: 100%;
+    height: 28vh;
+
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    background: linear-gradient(
+    180deg,
+    #F8FCFF 0%,
+    #D9F1FF 55%,
+    #7CCBFF 100%
+    );
+    color:rgb(0, 0, 0);
+    margin: 0%;
+    padding: 0;
+}
+
+.footer .circulo1{
+    display: flex;
+    flex-direction: row;
+    color: #000;
+
+    width: 9.3vw;
+    margin: auto;
+    height: 21vh;
+    border-radius:50%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background:
+        radial-gradient(circle at 30% 30%,
+
+        #ffffff 0%,
+        #f8f8f8 45%,
+        #dcdcdc 100%);
+
+    border:2px solid #fdfdfd;
+    box-shadow:
+        inset 0 0 0 3px #2ad8ff,      /* aro azul */
+        inset 3px 3px 6px rgba(255,255,255,.9), /* brillo */
+        inset -3px -3px 8px rgba(0,0,0,.08),    /* sombra interior */
+
+
+        6px 8px 12px rgba(0,0,0,.22);           /* sombra exterior */
+}
+
+.footer .circulo2{
+    width: 5.3vw;
+
+
+    margin: auto;
+    height: 11vh;
+    border-radius:50%;
+    background:
+
+        radial-gradient(circle at 30% 30%,
+            #ffffff 0%,
+            #f8f8f8 45%,
+            #dcdcdc 100%);
+
+    border:2px solid #fdfdfd;
+
+    box-shadow:
+        inset 0 0 0 3px #2ad8ff,      /* aro azul */
+        inset 3px 3px 6px rgba(255,255,255,.9), /* brillo */
+        inset -3px -3px 8px rgba(0,0,0,.08),    /* sombra interior */
+        7px 9px 10px rgba(0,0,0,.22);           /* sombra exterior */
+
+    margin-bottom: 10px;
+}
+
+/* Definición de la animación: Aparecer (opacity) y subir ligeramente (translateY) */
+@keyframes entradaSuave {
+    from {
+        opacity: 0;
+        transform: translateY(20px); /* Empieza 20px más abajo */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);    /* Termina en su posición original */
+    }
+}
+
+/* Clase que aplicaremos a los contenedores de tus componentes */
+.animacion-entrada {
+    animation: entradaSuave 0.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+    width: 100%; /* Asegura que ocupe todo el espacio */
+    
+}
