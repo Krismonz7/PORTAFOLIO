@@ -29,7 +29,7 @@ export const Experiencia = () => {
       
       <div className="tarjetas-experiencia">
         {experiencias.map((exp, index) => (
-          <div className="tarjeta-experiencia" key={index}>
+          <div className="tarjeta-experiencia" key={index} href={exp.link}>
             <div className="experiencia-icono-wrapper">
               <span className="experiencia-icono">{exp.icono}</span>
             </div>
@@ -42,6 +42,7 @@ export const Experiencia = () => {
           </div>
         ))}
       </div>
+      
       
     </div>
   )
